@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TheRoguePrince | Cybersecurity & SOC Portfolio</title>
-  <meta name="description" content="Portfolio and writeup blog of TheRoguePrince. HackTheBox Certified Penetration Testing Specialist (CPTS), 3-Year HTB Prodigy Rank, currently building beginner-level SOC and Blue Team skills." />
+  <title>Abhishek R S (TheRoguePrince) | Offensive Security & VAPT Portfolio</title>
+  <meta name="description" content="Offensive security and VAPT portfolio of Abhishek R S (TheRoguePrince). HackTheBox Certified Penetration Testing Specialist (CPTS), 3-Year HTB Prodigy Rank, Active Directory, Web App Pentesting, and Python automation." />
 
   <!-- Google Fonts: Inter (UI & Prose) + JetBrains Mono (Code & Metadata) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,7 +38,6 @@
   </script>
 
   <style id="custom-amoled-styles">
-    /* True AMOLED Black (#000000) Executive Aesthetic */
     :root {
       color-scheme: dark;
     }
@@ -51,12 +50,10 @@
       overflow-x: hidden;
     }
 
-    /* Subtle top radial ambient light */
     .oled-spotlight {
       background: radial-gradient(70% 38% at 50% 0%, rgba(255, 255, 255, 0.035) 0%, rgba(16, 185, 129, 0.015) 45%, rgba(0, 0, 0, 0) 100%);
     }
 
-    /* Minimal custom scrollbars */
     ::-webkit-scrollbar {
       width: 6px;
       height: 6px;
@@ -72,7 +69,6 @@
       background: #3f3f46;
     }
 
-    /* Prose & Markdown Reader Styling inside Inline Expandable Reader */
     .article-prose h2 {
       font-size: 1.25rem;
       font-weight: 600;
@@ -138,30 +134,26 @@
 </head>
 <body class="bg-black text-zinc-100 selection:bg-emerald-500/20 selection:text-emerald-300 min-h-screen flex flex-col">
 
-  <!-- ==========================================================================
-       SUBTLE TOP AMBIENT LIGHT
-  =========================================================================== -->
+  <!-- SUBTLE TOP AMBIENT LIGHT -->
   <div class="fixed inset-0 pointer-events-none oled-spotlight z-0"></div>
 
-  <!-- ==========================================================================
-       STICKY NAVIGATION BAR
-  =========================================================================== -->
+  <!-- STICKY NAVIGATION BAR -->
   <header class="sticky top-0 z-40 bg-black/85 backdrop-blur-md border-b border-amoled-border">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
       <!-- Brand / Identity -->
       <a href="#" class="flex items-center gap-3 group focus:outline-none">
         <div class="w-8 h-8 rounded-lg bg-amoled-elevated border border-amoled-border group-hover:border-zinc-600 flex items-center justify-center transition-colors">
-          <span class="font-mono text-xs font-semibold tracking-tighter text-white">RP</span>
+          <span class="font-mono text-xs font-semibold tracking-tighter text-white">AR</span>
         </div>
         <div class="flex flex-col">
-          <span id="nav-author-name" class="text-sm font-semibold tracking-tight text-white group-hover:text-zinc-200 transition-colors">TheRoguePrince</span>
-          <span class="text-[11px] font-mono text-zinc-500 hidden sm:inline">HTB CPTS · Prodigy Rank</span>
+          <span id="nav-author-name" class="text-sm font-semibold tracking-tight text-white group-hover:text-zinc-200 transition-colors">Abhishek R S</span>
+          <span class="text-[11px] font-mono text-zinc-500 hidden sm:inline">TheRoguePrince · HTB CPTS</span>
         </div>
       </a>
 
       <!-- Center Navigation Links -->
       <nav class="hidden md:flex items-center gap-1 text-xs font-medium text-zinc-400">
-        <a href="#experience" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-amoled-elevated transition-colors">Experience &amp; Profile</a>
+        <a href="#experience" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-amoled-elevated transition-colors">Profile</a>
         <a href="#certifications" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-amoled-elevated transition-colors">Certifications</a>
         <a href="#skills" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-amoled-elevated transition-colors">Skills</a>
         <a href="#writeups" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-amoled-elevated transition-colors">Writeups</a>
@@ -170,7 +162,6 @@
 
       <!-- Right Verified Profile Icons -->
       <div class="flex items-center gap-1.5">
-        <!-- HackTheBox Profile Link -->
         <a id="nav-htb" href="https://profile.hackthebox.com/profile/019c5aa6-b8c6-7060-8c85-8a674387efaf" target="_blank" rel="noopener noreferrer" title="HackTheBox Profile (Prodigy Rank)"
            class="p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-amoled-elevated border border-transparent hover:border-amoled-border transition-all">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -180,52 +171,40 @@
           </svg>
         </a>
 
-        <!-- GitHub Link (Automatically shown when githubUrl is added in PORTFOLIO_DATA) -->
-        <a id="nav-github" href="#" target="_blank" rel="noopener noreferrer" title="GitHub"
+        <a id="nav-github" href="https://github.com/TheRogue-Prince" target="_blank" rel="noopener noreferrer" title="GitHub"
            class="hidden p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-amoled-elevated border border-transparent hover:border-amoled-border transition-all">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
             <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
           </svg>
         </a>
-
-        <!-- LinkedIn Link -->
-
       </div>
     </div>
   </header>
 
-  <!-- ==========================================================================
-       MAIN CONTENT CONTAINER
-  =========================================================================== -->
+  <!-- MAIN CONTENT CONTAINER -->
   <main class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 pt-12 pb-24 flex-1 w-full">
 
-    <!-- ========================================================================
-         1. HERO / INTRO SECTION (Strictly CPTS, 3-Year HTB Prodigy, AI Sec & Python)
-    ========================================================================= -->
+    <!-- 1. HERO / INTRO SECTION -->
     <section id="overview" class="pb-14 border-b border-amoled-border">
-      <!-- Current Focus Pill -->
       <div class="inline-flex items-center gap-2.5 px-3 py-1 rounded-full bg-amoled-surface border border-amoled-border mb-6">
         <span class="relative flex h-2 w-2">
           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
           <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
         </span>
         <span id="hero-status" class="font-mono text-[11px] text-zinc-300 tracking-wide">
-          HTB CPTS Certified · 3 Years on HackTheBox (Prodigy Rank) · SOC Learning Focus
+          HTB CPTS Certified · 3 Years on HackTheBox (Prodigy Rank) · VAPT
         </span>
       </div>
 
-      <!-- Handle & Headline -->
-      <div class="font-mono text-xs uppercase tracking-widest text-emerald-400 mb-2" id="hero-name-kicker">TheRoguePrince</div>
+      <div class="font-mono text-xs uppercase tracking-widest text-emerald-400 mb-2" id="hero-name-kicker">Abhishek R S // TheRoguePrince</div>
       <h1 id="hero-title" class="text-3xl sm:text-5xl font-semibold tracking-tight text-white leading-[1.15] max-w-3xl">
-        Offensive Security Practitioner &amp; SOC Analyst Learner.
+        Offensive Security &amp; VAPT Practitioner.
       </h1>
 
-      <!-- Intro Bio (CPTS & HTB Prodigy highlighted; no CAPT in intro) -->
       <p id="hero-bio" class="mt-5 text-zinc-400 text-base sm:text-lg leading-relaxed max-w-3xl font-normal">
-        HackTheBox Certified Penetration Testing Specialist (<span class="text-zinc-100 font-mono text-sm">HTB CPTS</span>) with a 3-year <span class="text-zinc-100 font-medium">HackTheBox</span> profile at <span class="text-zinc-100 font-mono text-sm">Prodigy Rank</span>. My current beginner-level focus is building <span class="text-zinc-100 font-medium">SOC and Blue Team</span> skills, including security monitoring, log analysis, SIEM fundamentals, threat detection, and incident response. I also maintain a secondary research interest in <span class="text-zinc-100 font-medium">AI Security and Model Context Protocol (MCP)</span>, and use <span class="text-zinc-100 font-mono text-sm">Python</span> for scripting and automation.
+        HackTheBox Certified Penetration Testing Specialist (<span class="text-zinc-100 font-mono text-sm">HTB CPTS</span>) with 3 years on <span class="text-zinc-100 font-medium">HackTheBox</span> at <span class="text-zinc-100 font-mono text-sm">Prodigy Rank</span>. Focused on web application, network, and <span class="text-zinc-100 font-medium">Active Directory</span> penetration testing, vulnerability reporting, and <span class="text-zinc-100 font-mono text-sm">Python</span> automation. Also researching <span class="text-zinc-100 font-medium">AI-assisted pentesting</span> using Model Context Protocol (<span class="text-zinc-100 font-mono text-sm">MCP</span>).
       </p>
 
-      <!-- Direct Hero Action Buttons -->
       <div class="mt-8 flex flex-wrap items-center gap-3">
         <a id="hero-cpts-btn" href="https://academy.hackthebox.com/achievement/badge/be58fbac-ce62-11f1-9524-0affe7dfeb45" target="_blank" rel="noopener noreferrer"
            class="px-4 py-2.5 rounded-lg bg-white text-black font-medium text-xs sm:text-sm hover:bg-zinc-200 transition-colors inline-flex items-center gap-2">
@@ -244,26 +223,23 @@
           <span>LinkedIn ↗</span>
         </a>
 
-        <!-- GitHub Hero Button (Automatically shown if githubUrl is populated in PORTFOLIO_DATA) -->
-        <a id="hero-github-btn" href="#" target="_blank" rel="noopener noreferrer"
+        <a id="hero-github-btn" href="https://github.com/TheRogue-Prince" target="_blank" rel="noopener noreferrer"
            class="hidden px-4 py-2.5 rounded-lg bg-amoled-surface hover:bg-amoled-elevated text-zinc-300 border border-amoled-border hover:border-amoled-borderLight font-mono text-xs transition-all items-center gap-2">
           <span>GitHub ↗</span>
         </a>
       </div>
     </section>
 
-    <!-- ========================================================================
-         2. EXPERIENCE & PROFILE SECTION
-    ========================================================================= -->
+    <!-- 2. PROFILE & FOCUS SECTION -->
     <section id="experience" class="pt-14 pb-14 border-b border-amoled-border">
       <div class="mb-8">
         <div class="flex items-center gap-2 font-mono text-xs text-emerald-400 uppercase tracking-wider mb-1">
           <span>// 01</span>
-          <span>Experience &amp; Profile</span>
+          <span>Profile</span>
         </div>
-        <h2 class="text-2xl font-semibold tracking-tight text-white">Practitioner Profile &amp; Current Focus</h2>
+        <h2 class="text-2xl font-semibold tracking-tight text-white">Offensive Security Background</h2>
         <p class="text-sm text-zinc-400 mt-1">
-          Offensive security background on HackTheBox, with a primary beginner-level learning track in SOC operations and Blue Team fundamentals.
+          Hands-on penetration testing across enterprise networks, web applications, and custom Python tooling.
         </p>
       </div>
 
@@ -272,9 +248,7 @@
       </div>
     </section>
 
-    <!-- ========================================================================
-         3. CERTIFICATIONS SECTION (CPTS & CAPT)
-    ========================================================================= -->
+    <!-- 3. CERTIFICATIONS SECTION -->
     <section id="certifications" class="pt-14 pb-14 border-b border-amoled-border">
       <div class="mb-8">
         <div class="flex items-center gap-2 font-mono text-xs text-emerald-400 uppercase tracking-wider mb-1">
@@ -283,7 +257,7 @@
         </div>
         <h2 class="text-2xl font-semibold tracking-tight text-white">Certifications</h2>
         <p class="text-sm text-zinc-400 mt-1">
-          Offensive security certifications held.
+          Practical offensive security certifications.
         </p>
       </div>
 
@@ -292,18 +266,16 @@
       </div>
     </section>
 
-    <!-- ========================================================================
-         4. SKILLS SECTION
-    ========================================================================= -->
+    <!-- 4. SKILLS SECTION -->
     <section id="skills" class="pt-14 pb-14 border-b border-amoled-border">
       <div class="mb-8">
         <div class="flex items-center gap-2 font-mono text-xs text-emerald-400 uppercase tracking-wider mb-1">
           <span>// 03</span>
-          <span>Capabilities &amp; Learning Track</span>
+          <span>Capabilities</span>
         </div>
-        <h2 class="text-2xl font-semibold tracking-tight text-white">Skills</h2>
+        <h2 class="text-2xl font-semibold tracking-tight text-white">Technical Skills</h2>
         <p class="text-sm text-zinc-400 mt-1">
-          SOC and Blue Team learning priorities, offensive security background, and Python programming.
+          Core penetration testing domains, tooling, and scripting.
         </p>
       </div>
 
@@ -312,9 +284,7 @@
       </div>
     </section>
 
-    <!-- ========================================================================
-         5. WRITEUPS & RESEARCH ARTICLES (Inline Reader Ready)
-    ========================================================================= -->
+    <!-- 5. WRITEUPS & RESEARCH ARTICLES -->
     <section id="writeups" class="pt-14">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
         <div>
@@ -322,13 +292,12 @@
             <span>// 04</span>
             <span>Writeups &amp; Research</span>
           </div>
-          <h2 class="text-2xl font-semibold tracking-tight text-white">Writeups &amp; Secondary Research</h2>
+          <h2 class="text-2xl font-semibold tracking-tight text-white">Writeups &amp; Security Research</h2>
           <p class="text-sm text-zinc-400 mt-1">
-            An existing research writeup exploring AI-assisted penetration testing, Model Context Protocol (MCP), and controlled tool execution. This remains secondary to my current SOC learning focus.
+            Technical writeups on penetration testing, AI-assisted security tooling (MCP), and lab walkthroughs.
           </p>
         </div>
 
-        <!-- Search Input (Shown automatically once writeups are added to PORTFOLIO_DATA.writeups) -->
         <div id="writeup-controls" class="hidden items-center gap-2 w-full md:w-auto">
           <div class="relative flex-1 md:w-64">
             <svg class="w-4 h-4 text-zinc-500 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -341,102 +310,92 @@
         </div>
       </div>
 
-      <!-- Category Filter Tabs (Shown automatically once writeups are added) -->
       <div id="writeup-tabs-bar" class="hidden flex-wrap items-center justify-between gap-3 mb-6">
         <div id="writeup-tabs" class="flex flex-wrap items-center gap-1.5"></div>
         <div class="text-xs font-mono text-zinc-500" id="writeup-count-label"></div>
       </div>
 
-      <!-- Writeups List + Inline Expandable Reader Container -->
       <div id="writeups-container" class="space-y-3">
         <!-- Populated dynamically from PORTFOLIO_DATA.writeups -->
       </div>
     </section>
 
-    <!-- ========================================================================
-         OPTIONAL PROJECTS SECTION (Hidden automatically unless items are added in code)
-    ========================================================================= -->
+    <!-- 6. PROJECTS SECTION (Hidden automatically if empty) -->
     <section id="projects-section" class="hidden pt-14 mt-14 border-t border-amoled-border">
       <div class="mb-8">
         <div class="flex items-center gap-2 font-mono text-xs text-emerald-400 uppercase tracking-wider mb-1">
           <span>// 05</span>
-          <span>Projects &amp; Notes</span>
+          <span>Projects &amp; Reports</span>
         </div>
-        <h2 class="text-2xl font-semibold tracking-tight text-white">Projects &amp; Links</h2>
-        <p class="text-sm text-zinc-400 mt-1">Selected projects and external websites.</p>
+        <h2 class="text-2xl font-semibold tracking-tight text-white">Projects &amp; Artifacts</h2>
+        <p class="text-sm text-zinc-400 mt-1">Security projects, automation tools, and sample VAPT reports.</p>
       </div>
       <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
     </section>
 
   </main>
 
-  <!-- ==========================================================================
-       FOOTER
-  =========================================================================== -->
+  <!-- FOOTER -->
   <footer class="border-t border-amoled-border bg-black py-10 px-4 sm:px-6 mt-auto">
     <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 text-xs text-zinc-500">
       <div class="space-y-1">
-        <div class="font-mono text-zinc-300 font-medium" id="footer-name">TheRoguePrince</div>
-        <p>Offensive Security &amp; SOC Learning Portfolio · AI/MCP Research</p>
+        <div class="font-mono text-zinc-300 font-medium" id="footer-name">Abhishek R S</div>
+        <p>Offensive Security &amp; VAPT Portfolio · TheRoguePrince</p>
       </div>
       <div class="flex flex-wrap items-center gap-5 font-mono">
         <a id="footer-cpts" href="https://academy.hackthebox.com/achievement/badge/be58fbac-ce62-11f1-9524-0affe7dfeb45" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-200 transition-colors">Verified CPTS Badge ↗</a>
         <a id="footer-htb" href="https://profile.hackthebox.com/profile/019c5aa6-b8c6-7060-8c85-8a674387efaf" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-200 transition-colors">HackTheBox ↗</a>
-        <a id="footer-github" href="#" target="_blank" rel="noopener noreferrer" class="hidden hover:text-zinc-200 transition-colors">GitHub ↗</a>
+        <a id="footer-github" href="https://github.com/TheRogue-Prince" target="_blank" rel="noopener noreferrer" class="hidden hover:text-zinc-200 transition-colors">GitHub ↗</a>
         <a id="footer-linkedin" href="https://www.linkedin.com/in/abhishek-r-13bb7834b/" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-200 transition-colors">LinkedIn ↗</a>
       </div>
     </div>
   </footer>
 
-  <!-- ==========================================================================
-       PORTFOLIO DATA CONFIGURATION (Edit directly in code to update site)
-  =========================================================================== -->
+  <!-- PORTFOLIO DATA CONFIGURATION -->
   <script id="portfolio-data-script">
     const PORTFOLIO_DATA = {
       profile: {
-        name: "TheRoguePrince",
-        status: "HTB CPTS Certified · 3 Years on HackTheBox (Prodigy Rank) · SOC Learning Focus",
-        headline: "Offensive Security Practitioner & SOC Analyst Learner.",
+        name: "Abhishek R S",
+        kicker: "Abhishek R S // TheRoguePrince",
+        status: "HTB CPTS Certified · 3 Years on HackTheBox (Prodigy Rank) · VAPT",
+        headline: "Offensive Security & VAPT Practitioner.",
         links: {
           cptsBadge: "https://academy.hackthebox.com/achievement/badge/be58fbac-ce62-11f1-9524-0affe7dfeb45",
           hackthebox: "https://profile.hackthebox.com/profile/019c5aa6-b8c6-7060-8c85-8a674387efaf",
-          githubUrl: "https://github.com/TheRogue-Prince"
+          githubUrl: "https://github.com/TheRogue-Prince",
+          linkedin: "https://www.linkedin.com/in/abhishek-r-13bb7834b/"
         }
       },
 
-      // ========================================================================
-      // 1. EXPERIENCE & PROFILE
-      // ========================================================================
+      // 1. PROFILE & FOCUS
       experience: [
         {
           tag: "3 YEARS · PRODIGY RANK",
           title: "HackTheBox Practitioner",
-          subtitle: "Offensive Security & Lab Progression",
-          description: "3-year active HackTheBox profile holding Prodigy Rank, practicing hands-on offensive security across enterprise-style networks, Active Directory, web/network exploitation, and privilege escalation.",
+          subtitle: "Offensive Security & Enterprise Labs",
+          description: "3-year active HackTheBox profile holding Prodigy Rank. Hands-on experience across enterprise-style networks, Active Directory attack paths, web exploitation, and privilege escalation.",
           linkUrl: "https://profile.hackthebox.com/profile/019c5aa6-b8c6-7060-8c85-8a674387efaf",
           linkLabel: "View HackTheBox Profile ↗"
         },
         {
-        tag: "CURRENT FOCUS · BEGINNER",
-        title: "SOC Analyst (Beginner Learning Track)",
-        subtitle: "Security Operations Center (SOC) · Blue Team",
-        description: "Currently focusing on SOC fundamentals from the ground up, learning security monitoring, threat detection, log analysis, SIEM tools, incident response, and threat investigation while building practical Blue Team skills.",
-        linkUrl: "",
-        linkLabel: ""
-        },
-        {
-          tag: "CORE LANGUAGE",
-          title: "Python",
-          subtitle: "Scripting & Security Automation",
-          description: "Learning and using Python as my sole programming language for security scripting, task automation, and practical cybersecurity workflows.",
+          tag: "PRIMARY FOCUS · VAPT",
+          title: "Web, Network & AD Pentesting",
+          subtitle: "Vulnerability Assessment & Reporting",
+          description: "End-to-end penetration testing covering reconnaissance, OWASP Top 10 web vulnerabilities, Active Directory enumeration, lateral movement, and clear technical remediation reporting.",
           linkUrl: "",
           linkLabel: ""
+        },
+        {
+          tag: "AUTOMATION & RESEARCH",
+          title: "Python & AI-Assisted Tooling",
+          subtitle: "Scripting & MCP Workflows",
+          description: "Writing Python scripts for reconnaissance and security task automation, alongside research into controlled AI-assisted pentesting using Model Context Protocol (MCP) and FastMCP.",
+          linkUrl: "https://github.com/TheRogue-Prince",
+          linkLabel: "View GitHub ↗"
         }
       ],
 
-      // ========================================================================
-      // 2. CERTIFICATIONS (CPTS & CAPT)
-      // ========================================================================
+      // 2. CERTIFICATIONS
       certifications: [
         {
           code: "HTB CPTS",
@@ -444,10 +403,10 @@
           issuer: "HackTheBox",
           status: "Verified",
           verifyUrl: "https://academy.hackthebox.com/achievement/badge/be58fbac-ce62-11f1-9524-0affe7dfeb45",
-          description: "Practical offensive security certification demonstrating end-to-end penetration testing across enterprise networks, Active Directory, web applications, and privilege escalation.",
+          description: "Practical offensive security certification covering end-to-end penetration testing across enterprise networks, Active Directory, web applications, privilege escalation, and commercial-grade reporting.",
           highlights: [
             "Verified HackTheBox Achievement Badge",
-            "Enterprise Network & Active Directory Penetration Testing"
+            "Enterprise Network, Web & Active Directory Pentesting"
           ]
         },
         {
@@ -455,73 +414,52 @@
           title: "Certified Associate Penetration Tester (CAPT)",
           issuer: "Hackviser",
           status: "Certified",
-          verifyUrl: "", // Paste your Hackviser CAPT verification link here later if desired
+          verifyUrl: "",
           description: "Offensive security certification by Hackviser validating core penetration testing methodology and practical exploitation skills.",
           highlights: [
             "Hackviser Certified Associate Penetration Tester",
-            "Offensive Security & Exploitation Fundamentals"
+            "Offensive Security & Exploitation Methodology"
           ]
         }
       ],
 
-      // ========================================================================
       // 3. SKILLS
-      // ========================================================================
       skills: [
         {
-          category: "Offensive Security",
-          subtitle: "HTB CPTS · 3-Year Prodigy Rank",
+          category: "Penetration Testing",
+          subtitle: "Web · Network · Active Directory",
           items: [
-            "Penetration Testing (HTB CPTS)",
-            "HackTheBox Labs (Prodigy Rank · 3 Years)",
-            "Network & Web Exploitation",
-            "Privilege Escalation"
+            "Web Application Testing (OWASP Top 10)",
+            "Active Directory Enumeration & Exploitation",
+            "Network Reconnaissance & Lateral Movement",
+            "Linux & Windows Privilege Escalation",
+            "VAPT Reporting & Remediation Guidance"
           ]
         },
         {
-          category: "SOC & Blue Team (Primary Focus)",
-          subtitle: "Beginner Learning Track",
+          category: "Tools & Frameworks",
+          subtitle: "Daily Offensive Stack",
           items: [
-            "SOC Fundamentals & Security Monitoring",
-            "Log Analysis & SIEM Fundamentals",
-            "Threat Detection & Investigation",
-            "Incident Response Fundamentals"
+            "Burp Suite & Postman",
+            "BloodHound, NetExec & Impacket",
+            "Nmap, ffuf & Nuclei",
+            "Metasploit & Ligolo-ng",
+            "Kali Linux"
           ]
         },
         {
-          category: "Programming",
-          subtitle: "Primary & Sole Language",
+          category: "Scripting & Research",
+          subtitle: "Automation & AI Security",
           items: [
-            "Python (Scripting & Automation, Learning)"
+            "Python (Security Scripting & Automation)",
+            "Bash Scripting",
+            "Model Context Protocol (MCP) & FastMCP",
+            "Malware Image Classification (ML)"
           ]
         }
       ],
 
-      // ========================================================================
-      // 4. WRITEUPS & ARTICLES (Add items to this array in code when ready)
-      // Clicking any writeup card expands the full Markdown writeup inline.
-      //
-      // Example template to copy/uncomment when you publish a writeup or MCP article:
-      // {
-      //   id: "mcp-security-overview",
-      //   title: "Understanding Model Context Protocol (MCP) Security",
-      //   category: "AI Security & MCP", // "HTB Writeups" | "AI Security & MCP" | "Notes"
-      //   date: "2026",
-      //   readTime: "5 min read",
-      //   badge: "MCP Research",
-      //   tags: ["MCP", "AI Security", "Python"],
-      //   externalUrl: "", // Optional: "https://..." if also hosted externally
-      //   externalLabel: "Open External Article ↗",
-      //   summary: "Short summary displayed on the card before expanding...",
-      //   content: `## Overview
-      // Write your full walkthrough or article here using Markdown.
-      //
-      // ### Enumeration / Code Example
-      // \`\`\`python
-      // print("Hello from TheRoguePrince")
-      // \`\`\``
-      // }
-      // ========================================================================
+      // 4. WRITEUPS & ARTICLES
       writeups: [
         {
           id: "ai-assisted-pentesting-gemini-claude-mcp-fastmcp",
@@ -529,7 +467,7 @@
           category: "AI Security & MCP",
           date: "August 2026",
           readTime: "8 min read",
-          badge: "///\\",
+          badge: "MCP Research",
           tags: ["AI Security", "Gemini", "Claude", "MCP", "FastMCP", "Kali Linux"],
           summary: "A hands-on experiment in using AI assistants for reconnaissance and security tooling, moving from a lightweight Gemini prototype to a controlled MCP and FastMCP setup.",
           content: `## The Shift
@@ -636,38 +574,29 @@ For anyone worried about AI taking over cybersecurity roles, the real question i
 
 AI is an incredibly powerful partner. But the strategy, critical thinking, and ultimate decision-making still belong to the human behind the keyboard.
 
-### Strategic trajectory
-
-\`\`\`text
-AI-assisted execution
-        +
-Human judgment and strategy
-        |
-        v
-A controlled, repeatable workflow
-\`\`\`
-
 **Written by TheRoguePrince**`
         }
       ],
 
-      // ========================================================================
-      // 5. OPTIONAL PROJECTS / LINKS (Section stays hidden while empty)
-      // ========================================================================
+      // 5. PROJECTS & ARTIFACTS (Uncomment and add links when ready)
       projects: [
-        {
-          type: "Website",
-          title: "Lazarus",
-          description: "Visit the Lazarus One website.",
-          url: "https://lazarus-one.github.io/"
-        }
+        // {
+        //   type: "VAPT Report",
+        //   title: "Sanitized Penetration Testing Report",
+        //   description: "Commercial-style VAPT report covering scope, CVSS scoring, reproduction steps, and remediation.",
+        //   url: "https://github.com/TheRogue-Prince/..."
+        // },
+        // {
+        //   type: "ML / Security",
+        //   title: "Malware Image Classification",
+        //   description: "Deep learning model classifying malware families from binary-to-image representations.",
+        //   url: "https://github.com/TheRogue-Prince/..."
+        // }
       ]
     };
   </script>
 
-  <!-- ==========================================================================
-       RENDERING & INLINE ARTICLE READER ENGINE
-  =========================================================================== -->
+  <!-- RENDERING & INLINE ARTICLE READER ENGINE -->
   <script>
     let currentCategory = "All";
     let currentSearchQuery = "";
@@ -681,7 +610,6 @@ A controlled, repeatable workflow
       renderWriteupsSection();
       renderProjectsSection();
 
-      // Auto-expand writeup if URL hash points to #writeup-<id>
       if (window.location.hash && window.location.hash.startsWith("#writeup-")) {
         const targetId = window.location.hash.replace("#writeup-", "");
         const exists = PORTFOLIO_DATA.writeups.some(w => w.id === targetId);
@@ -699,7 +627,7 @@ A controlled, repeatable workflow
     function syncProfileLinks() {
       const p = PORTFOLIO_DATA.profile;
       document.getElementById("nav-author-name").textContent = p.name;
-      document.getElementById("hero-name-kicker").textContent = p.name;
+      document.getElementById("hero-name-kicker").textContent = p.kicker || p.name;
       document.getElementById("hero-status").textContent = p.status;
       document.getElementById("hero-title").textContent = p.headline;
       document.getElementById("footer-name").textContent = p.name;
@@ -726,7 +654,6 @@ A controlled, repeatable workflow
       setLink("hero-cpts-btn", p.links.cptsBadge);
       setLink("footer-cpts", p.links.cptsBadge);
 
-      setLink("nav-linkedin", p.links.linkedin);
       setLink("hero-linkedin-btn", p.links.linkedin);
       setLink("footer-linkedin", p.links.linkedin);
 
@@ -735,9 +662,6 @@ A controlled, repeatable workflow
       setLink("footer-github", p.links.githubUrl, true);
     }
 
-    // ============================================================================
-    // 1. EXPERIENCE & PROFILE
-    // ============================================================================
     function renderExperience() {
       const container = document.getElementById("experience-container");
       container.innerHTML = PORTFOLIO_DATA.experience.map(item => `
@@ -768,9 +692,6 @@ A controlled, repeatable workflow
       `).join("");
     }
 
-    // ============================================================================
-    // 2. CERTIFICATIONS
-    // ============================================================================
     function renderCertifications() {
       const container = document.getElementById("certs-container");
       container.innerHTML = PORTFOLIO_DATA.certifications.map(cert => {
@@ -822,9 +743,6 @@ A controlled, repeatable workflow
       }).join("");
     }
 
-    // ============================================================================
-    // 3. SKILLS
-    // ============================================================================
     function renderSkills() {
       const container = document.getElementById("skills-container");
       container.innerHTML = PORTFOLIO_DATA.skills.map(group => `
@@ -845,16 +763,12 @@ A controlled, repeatable workflow
       `).join("");
     }
 
-    // ============================================================================
-    // 4. WRITEUPS & INLINE EXPANDABLE READER
-    // ============================================================================
     function renderWriteupsSection() {
       const container = document.getElementById("writeups-container");
       const controlsEl = document.getElementById("writeup-controls");
       const tabsBarEl = document.getElementById("writeup-tabs-bar");
       const countLabel = document.getElementById("writeup-count-label");
 
-      // Sleek "Publishing Soon" state when writeups array is empty
       if (!PORTFOLIO_DATA.writeups || PORTFOLIO_DATA.writeups.length === 0) {
         controlsEl.classList.add("hidden");
         controlsEl.classList.remove("flex");
@@ -869,10 +783,10 @@ A controlled, repeatable workflow
                 <span>WRITEUPS &amp; RESEARCH | PUBLISHING SOON</span>
               </div>
               <h3 class="text-base sm:text-lg font-semibold text-white tracking-tight">
-                HackTheBox Walkthroughs &amp; AI Security / MCP Articles
+                HackTheBox Walkthroughs &amp; VAPT Research
               </h3>
               <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-                Detailed HackTheBox machine writeups and articles on Model Context Protocol (MCP) and AI Security are currently being drafted and will be published here soon.
+                Technical writeups on penetration testing, Active Directory, and AI security are currently being drafted and will be published here soon.
               </p>
             </div>
             <a href="https://profile.hackthebox.com/profile/019c5aa6-b8c6-7060-8c85-8a674387efaf" target="_blank" rel="noopener noreferrer"
@@ -884,7 +798,6 @@ A controlled, repeatable workflow
         return;
       }
 
-      // When writeups exist in PORTFOLIO_DATA.writeups, show search + category tabs + expandable cards
       controlsEl.classList.remove("hidden");
       controlsEl.classList.add("flex");
       tabsBarEl.classList.remove("hidden");
@@ -924,7 +837,6 @@ A controlled, repeatable workflow
                        ? "bg-[#060608] border-zinc-600 shadow-2xl"
                        : "bg-amoled-surface hover:bg-amoled-elevated border-amoled-border hover:border-amoled-borderLight"
                    }">
-            <!-- Clickable Card Header -->
             <div onclick="toggleWriteupReader('${escapeHtml(item.id)}')"
                  class="p-5 sm:p-6 cursor-pointer select-none">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
@@ -982,7 +894,6 @@ A controlled, repeatable workflow
               ` : ""}
             </div>
 
-            <!-- INLINE EXPANDED ARTICLE VIEW -->
             ${isExpanded ? `
               <div class="border-t border-amoled-borderLight bg-black px-5 sm:px-8 py-6 sm:py-8 rounded-b-xl">
                 <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-6 border-b border-amoled-border text-xs font-mono text-zinc-400">
@@ -1093,9 +1004,6 @@ A controlled, repeatable workflow
       }, 1800);
     }
 
-    // ============================================================================
-    // 5. OPTIONAL PROJECTS SECTION (Hidden unless populated in code)
-    // ============================================================================
     function renderProjectsSection() {
       const sectionEl = document.getElementById("projects-section");
       const container = document.getElementById("projects-container");
@@ -1129,9 +1037,6 @@ A controlled, repeatable workflow
       `).join("");
     }
 
-    // ============================================================================
-    // MARKDOWN PARSER FOR INLINE ARTICLE READER
-    // ============================================================================
     function renderMarkdownToHtml(markdown) {
       if (!markdown) return "<p>No content available.</p>";
 
